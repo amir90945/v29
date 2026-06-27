@@ -1,0 +1,19 @@
+VordexFX PRO Bot v4.0.1
+Enterprise Admin Control release
+39 admin-controlled modules
+230 tests collected and passed
+268 Telegram handlers built successfully
+22 persistent ConversationHandlers configured
+Python compile passed
+Ruff passed
+Bandit executable-code scan passed
+Encrypted backup verification and safe restore included
+User/admin watchlists and trade journals included
+Media, URL-button, scheduled and A/B broadcast queue included
+Notification quiet hours and timezone enforcement included
+Multi-market recurring/percentage/proximity price alerts included
+Two-step approval is disabled and absent from active admin permissions
+Existing Mini App intentionally preserved without redesign
+Real Telegram network submission was not performed because no production token is embedded
+Checksum-verified root runtime fallback restores folders omitted by GitHub uploads
+Railway incomplete-upload recovery simulation passed

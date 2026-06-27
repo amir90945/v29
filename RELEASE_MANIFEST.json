@@ -1,0 +1,26 @@
+{
+  "version": "4.0.1",
+  "release_date": "2026-06-27",
+  "admin_control_modules": 39,
+  "telegram_handlers": 268,
+  "persistent_conversations": 22,
+  "automated_tests": 230,
+  "validation": {
+    "compile": true,
+    "ruff": true,
+    "pytest": true,
+    "bandit": true,
+    "offline_preflight": true,
+    "package_integrity": true,
+    "application_build": true,
+    "railway_incomplete_upload_recovery": true
+  },
+  "excluded_by_request": [
+    "two-step approval",
+    "Mini App redesign"
+  ],
+  "notes": [
+    "Root vordex_runtime.zip restores nested runtime folders omitted by GitHub web uploads.",
+    "External market/news/channel/remote-backup integrations require their deployment credentials."
+  ]
+}
